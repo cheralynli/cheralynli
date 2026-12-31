@@ -5,6 +5,8 @@
 
 <sub>The monitor scrolls my latest commits; the shelf holds a book for each language I write.</sub>
 
+<a href="https://github.com/cheralynli">GitHub</a>
+
 <picture>
   <source media="(prefers-color-scheme: light)" srcset="https://www.gitskins.com/api/section/studio-about?username=cheralynli&mode=light&v=2026-11-11" />
   <img src="https://www.gitskins.com/api/section/studio-about?username=cheralynli&mode=dark&v=2026-11-11" width="100%" alt="About Cherriioo: Git gud" />
