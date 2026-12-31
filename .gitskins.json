@@ -1,0 +1,11 @@
+{
+  "username": "cheralynli",
+  "theme": "github-dark",
+  "outputDir": ".gitskins",
+  "widgets": [
+    "card",
+    "languages",
+    "streak",
+    "stats"
+  ]
+}
