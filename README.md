@@ -1,15 +1,33 @@
-## Hi there! I'm Cher
-**🍄About me**
+<a href="https://www.gitskins.com/github-profile-readme-generator?utm_source=github_readme&amp;utm_medium=readme&amp;utm_campaign=header_image&amp;utm_content=cheralynli"><picture>
+  <source media="(prefers-color-scheme: light)" srcset="https://www.gitskins.com/api/section/pixel-room?username=cheralynli&mode=light&v=2026-11-11" />
+  <img src="https://www.gitskins.com/api/section/pixel-room?username=cheralynli&mode=dark&v=2026-11-11" width="100%" alt="Cherriioo's pixel studio" />
+</picture></a>
 
-I'm a second-year datsci student in HKU curious about the world of code.
-My journey here is currently practicing python, HTML, and c++'s syntax through making mini projects!
-My goal is to work on cool projects starting from "Hello World" to building productivity apps and exploring software development tools.
+<sub>The monitor scrolls my latest commits; the shelf holds a book for each language I write.</sub>
 
-I'm interested in learning about how full-stack development works and how I can implement it in presenting data-driven insights.
+<a href="https://github.com/cheralynli">GitHub</a>
 
-**✨Looking forward**
+<picture>
+  <source media="(prefers-color-scheme: light)" srcset="https://www.gitskins.com/api/section/studio-about?username=cheralynli&mode=light&v=2026-11-11" />
+  <img src="https://www.gitskins.com/api/section/studio-about?username=cheralynli&mode=dark&v=2026-11-11" width="100%" alt="About Cherriioo: Git gud" />
+</picture>
 
+<picture>
+  <source media="(prefers-color-scheme: light)" srcset="https://www.gitskins.com/api/section/pixel-hud?username=cheralynli&mode=light&v=2026-11-11" />
+  <img src="https://www.gitskins.com/api/section/pixel-hud?username=cheralynli&mode=dark&v=2026-11-11" width="100%" alt="Commits, pull requests, stars and best streak" />
+</picture>
 
-I'm always open to collaborating on interesting projects or discussing about data science, app/web development, and everything in between!
+<picture>
+  <source media="(prefers-color-scheme: light)" srcset="https://www.gitskins.com/api/section/pixel-header?username=cheralynli&title=%3E+Projects&mode=light&v=2026-11-11" />
+  <img src="https://www.gitskins.com/api/section/pixel-header?username=cheralynli&title=%3E+Projects&mode=dark&v=2026-11-11" width="100%" alt="Projects" />
+</picture>
 
-Linkedin: cheralynlianto
+<a href="https://github.com/cheralynli/Goldrush"><picture><source media="(prefers-color-scheme: light)" srcset="https://www.gitskins.com/api/section/pixel-card?username=cheralynli&i=0&r=Goldrush&mode=light&v=2026-11-11" /><img src="https://www.gitskins.com/api/section/pixel-card?username=cheralynli&i=0&r=Goldrush&mode=dark&v=2026-11-11" width="49%" alt="Goldrush: " /></picture></a> <a href="https://github.com/cheralynli/Pomodoro-timer"><picture><source media="(prefers-color-scheme: light)" srcset="https://www.gitskins.com/api/section/pixel-card?username=cheralynli&i=1&r=Pomodoro-timer&mode=light&v=2026-11-11" /><img src="https://www.gitskins.com/api/section/pixel-card?username=cheralynli&i=1&r=Pomodoro-timer&mode=dark&v=2026-11-11" width="49%" alt="Pomodoro-timer: " /></picture></a>
+<a href="https://github.com/cheralynli/Always-Perfect-Eggs"><picture><source media="(prefers-color-scheme: light)" srcset="https://www.gitskins.com/api/section/pixel-card?username=cheralynli&i=2&r=Always-Perfect-Eggs&mode=light&v=2026-11-11" /><img src="https://www.gitskins.com/api/section/pixel-card?username=cheralynli&i=2&r=Always-Perfect-Eggs&mode=dark&v=2026-11-11" width="49%" alt="Always-Perfect-Eggs: " /></picture></a> <a href="https://github.com/cheralynli/Finding-Meme-o"><picture><source media="(prefers-color-scheme: light)" srcset="https://www.gitskins.com/api/section/pixel-card?username=cheralynli&i=3&r=Finding-Meme-o&mode=light&v=2026-11-11" /><img src="https://www.gitskins.com/api/section/pixel-card?username=cheralynli&i=3&r=Finding-Meme-o&mode=dark&v=2026-11-11" width="49%" alt="Finding-Meme-o: " /></picture></a>
+
+<picture>
+  <source media="(prefers-color-scheme: light)" srcset="https://www.gitskins.com/api/section/studio-log?username=cheralynli&mode=light&v=2026-11-11" />
+  <img src="https://www.gitskins.com/api/section/studio-log?username=cheralynli&mode=dark&v=2026-11-11" width="100%" alt="The last 26 weeks of contributions, the streak and the year" />
+</picture>
+
+<sub>Pixel Studio · made with <a href="https://www.gitskins.com/github-profile-readme-generator?utm_source=github_readme&amp;utm_medium=readme&amp;utm_campaign=footer&amp;utm_content=cheralynli">GitSkins</a></sub>
